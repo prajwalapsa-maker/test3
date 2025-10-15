@@ -1,0 +1,13 @@
+Django>=4.2,<5.0
+python-dotenv>=1.0.0
+
+# Optional dependencies for better file support
+openpyxl>=3.1.0  # For Excel files
+python-docx>=1.0.0  # For Word documents
+PyPDF2>=3.0.0  # For PDF files
+
+# Production server
+gunicorn>=21.2.0
+
+# Security
+django-ratelimit>=4.1.0
